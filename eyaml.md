@@ -1,3 +1,4 @@
+https://github.com/voxpupuli/hiera-eyaml
 - Поставить eyaml
 ```
 /opt/puppetlabs/bolt/bin/gem install --user-install hiera-eyaml
