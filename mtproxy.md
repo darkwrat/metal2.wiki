@@ -1,0 +1,5 @@
+- yum install createrepo
+- mkdir /opt/shine
+- положить mtproxy-1-1.el7.x86_64.rpm в /opt/shine
+- createrepo /opt/shine/
+- прокатить с модулем shine
